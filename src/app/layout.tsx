@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Fixed Deposit Forecaster',
+  title: 'Fixed Deposit',
   description: 'Calculate your FD returns and get personalized AI-powered advice to grow your wealth.',
 };
 

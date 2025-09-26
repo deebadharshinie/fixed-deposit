@@ -6,7 +6,7 @@ export default function Home() {
       <div className="w-full max-w-7xl mx-auto">
         <header className="text-center mb-10">
           <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl font-bold text-primary tracking-tight">
-            Fixed Deposit Forecaster
+            Fixed Deposit
           </h1>
           <p className="mt-3 text-lg sm:text-xl text-muted-foreground font-body max-w-3xl mx-auto">
             Plan your investments with precision. Calculate future values and receive AI-powered insights for smarter financial decisions.
